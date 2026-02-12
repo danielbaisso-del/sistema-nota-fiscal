@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Sidebar from './components/Sidebar';
 import Dashboard from './screens/Dashboard';
 import POS from './screens/POS';
+import Vendas from './screens/Vendas';
 import Inventory from './screens/Inventory';
 import { Screen } from './types';
 import { Bell } from 'lucide-react';
@@ -15,7 +16,8 @@ const App: React.FC = () => {
       case Screen.DASHBOARD:
         return <Dashboard />;
       case Screen.POS:
-        return <POS />;
+        // Temporariamente renderiza a nova tela de Vendas para preview
+        return <Vendas />;
       case Screen.INVENTORY:
         return <Inventory />;
       default:

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p-cerveja-1",
+    "nome": "Cerveja Pilsen 600ml",
+    "sku": "CERV-600",
+    "preco_unidade": 8.50,
+    "preco_kg": null,
+    "por_peso": false,
+    "categoria_id": null,
+    "imagem": null
+  },
+  {
+    "id": "p-lasanha-1",
+    "nome": "Lasanha Tradicional (por kg)",
+    "sku": "LAS-1",
+    "preco_unidade": 0,
+    "preco_kg": 45.00,
+    "por_peso": true,
+    "categoria_id": null,
+    "imagem": null
+  },
+  {
+    "id": "p-panini-1",
+    "nome": "Panini Presunto e Queijo",
+    "sku": "PAN-1",
+    "preco_unidade": 18.00,
+    "preco_kg": null,
+    "por_peso": false,
+    "categoria_id": null,
+    "imagem": null
+  }
+]
