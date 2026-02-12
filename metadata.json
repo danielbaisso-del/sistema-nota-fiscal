@@ -1,0 +1,7 @@
+{
+  "name": "ModaFlow ERP",
+  "description": "A high-end, minimalist ERP system for fashion retail featuring POS, inventory management, CRM, and AI-driven business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
